@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riovera | El viaje de un río: del manantial al mar, vida de ribera y paseos seguros</title>
+<meta name="description" content="Riovera es un espacio de lectura independiente sobre los ríos: cómo nacen, cómo viajan hasta el mar, qué vida albergan y cómo disfrutarlos con seguridad. An independent reading space about rivers.">
+
+<!-- Google AdSense / Google Ads script: pega aquí tu código / paste your site code here (inside head) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{--green:#1F4D3A;--green2:#2F6B50;--silver:#9DB9C3;--sun:#E9C46A;--bg:#F3F6F2;--white:#fff;--text:#243A31;--muted:#5C7268;--line:#D9E3DB;--r:12px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Alegreya Sans',system-ui,sans-serif;background:var(--white);color:var(--text);line-height:1.75;font-size:19px;width:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--green2)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:'Alegreya',Georgia,serif;font-weight:800;line-height:1.12;color:var(--green)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.narrow{max-width:800px}
+.en{font-style:italic;color:var(--muted);font-size:.93em}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--green)}
+.brand span{font-family:'Alegreya',serif;font-weight:800;font-size:1.8rem}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{color:var(--muted);text-decoration:none;font-weight:700;font-size:.95rem}
+nav a:hover{color:var(--green)}
+.hero{background:var(--bg);padding:60px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center}
+.hero-text{padding-bottom:60px}
+.hero h1{font-size:clamp(2.7rem,5.6vw,4.7rem);margin-bottom:16px}
+.hero h1 em{font-style:italic;color:var(--green2);font-weight:500}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:520px;margin-bottom:8px}
+.hero .en{margin-bottom:26px;display:block}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:14px 30px;border-radius:50px;font-weight:700;transition:background .2s}
+.btn:hover{background:var(--green2)}
+.hero-img{border-radius:300px 300px 0 0;overflow:hidden;background:#8fb0a0}
+.hero-img img{width:100%;height:520px;object-fit:cover}
+section{padding:84px 0}
+.tint{background:var(--bg)}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(2.1rem,3.8vw,3rem);margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.intro h2{font-size:clamp(2.1rem,3.6vw,2.9rem)}
+.intro p{margin-bottom:18px;color:var(--muted)}
+.short{background:var(--bg);border-left:4px solid var(--silver);border-radius:0 var(--r) var(--r) 0;padding:14px 20px;color:var(--text);font-size:.97rem}
+.short b{color:var(--green2)}
+.journey{position:relative;max-width:900px;margin:0 auto;padding-left:70px}
+.journey::before{content:"";position:absolute;left:24px;top:10px;bottom:10px;width:6px;border-radius:3px;background:linear-gradient(180deg,#B9D6E0,#5FA3BA)}
+.st{position:relative;padding:0 0 46px}
+.st:last-child{padding-bottom:0}
+.st .dot{position:absolute;left:-60px;top:2px;width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;font-family:'Alegreya',serif;font-weight:800;display:flex;align-items:center;justify-content:center;border:5px solid #fff;box-shadow:0 0 0 2px var(--silver)}
+.st small{display:block;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;color:var(--green2)}
+.st h3{font-size:1.9rem;margin:2px 0 8px}
+.st p{color:var(--muted);margin-bottom:6px}
+.st .row{display:grid;grid-template-columns:1fr 260px;gap:26px;align-items:start}
+.st img{border-radius:var(--r);height:170px;width:100%;object-fit:cover;background:#8fb0a0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split.flip .pic{order:2}
+.pic{border-radius:var(--r);overflow:hidden;background:#8fb0a0}
+.pic img{width:100%;height:100%;min-height:430px;object-fit:cover}
+.split h2{font-size:clamp(2rem,3.4vw,2.7rem);margin-bottom:14px}
+.split p{color:var(--muted);margin-bottom:16px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:660px}
+th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line);font-size:.98rem;vertical-align:top}
+th{background:var(--green);color:#fff;font-weight:700}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:700;color:var(--green)}
+td i{display:block;color:var(--muted);font-size:.88rem}
+.life{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.lf{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.lf img{width:100%;height:190px;object-fit:cover;background:#8fb0a0}
+.lf div{padding:22px 22px 26px}
+.lf h3{font-size:1.5rem;margin-bottom:6px}
+.lf p{font-size:.97rem;color:var(--muted);line-height:1.62}
+.safe{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.safe div{padding:18px 0 18px 42px;border-bottom:1px solid var(--line);position:relative}
+.safe div::before{content:"";position:absolute;left:4px;top:29px;width:14px;height:7px;border-left:3px solid var(--green2);border-bottom:3px solid var(--green2);transform:rotate(-45deg)}
+.safe h3{font-size:1.3rem;margin-bottom:2px}
+.safe p{color:var(--muted);font-size:.98rem;margin:0}
+.gal{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:16px}
+.gal figure{margin:0}
+.gal .ph{border-radius:var(--r);overflow:hidden;background:#8fb0a0}
+.gal img{width:100%;height:270px;object-fit:cover}
+.gal figcaption{font-size:.93rem;color:var(--muted);padding-top:10px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:700;font-size:1.12rem;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--green)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--green2)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:12px;color:var(--muted)}
+.ad-slot{width:100%;max-width:1200px;margin:0 auto;padding:30px 28px;min-height:120px;text-align:center}
+.disclaimer{background:var(--bg);border:1px solid var(--line);border-left:5px solid var(--sun);border-radius:var(--r);padding:30px 34px}
+.disclaimer h3{font-size:1.6rem;margin-bottom:10px}
+.disclaimer p{color:var(--muted);font-size:.97rem;margin-bottom:10px}
+footer{background:var(--green);color:#B5CFC1;padding:56px 0 32px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:32px}
+footer .brand,footer .brand span{color:#fff}
+.foot p{max-width:430px;font-size:.97rem;margin-top:14px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:.9rem}
+@media(max-width:960px){
+nav{display:none}
+.hero-grid,.intro,.split{grid-template-columns:1fr;gap:30px}
+.hero-text{padding-bottom:10px}
+.hero-img{border-radius:160px 160px 0 0}
+.hero-img img{height:340px}
+.split.flip .pic{order:0}
+.journey{padding-left:56px}
+.st .dot{left:-52px;width:38px;height:38px}
+.st .row{grid-template-columns:1fr}
+.life,.safe,.gal{grid-template-columns:1fr}
+.gal img{height:230px}
+.pic img{min-height:280px}
+section{padding:56px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="Riovera, inicio">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1F4D3A"/><path d="M26 7c-9 4-1 9-7 14s-2 9 2 12" fill="none" stroke="#9DB9C3" stroke-width="5" stroke-linecap="round"/><circle cx="12" cy="11" r="2.4" fill="#E9C46A"/></svg>
+      <span>Riovera</span>
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#sobre">Sobre nosotros</a></li>
+        <li><a href="#viaje">El viaje</a></li>
+        <li><a href="#vida">Vida de ribera</a></li>
+        <li><a href="#seguro">Paseos seguros</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Cada río cuenta un <em>viaje</em>.</h1>
+      <p>Riovera es un espacio de lectura independiente sobre los ríos. Te explicamos cómo nacen, cómo avanzan hasta el mar, qué vida albergan y cómo disfrutarlos con respeto y seguridad.</p>
+      <span class="en" lang="en">An independent reading space about rivers: how they begin, how they travel to the sea and how to enjoy them safely.</span>
+      <a class="btn" href="#sobre">Empezar a leer</a>
+    </div>
+    <div class="hero-img"><img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1100&q=80" alt="Río que serpentea entre árboles verdes" loading="eager"></div>
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap intro">
+    <h2>Por qué existe Riovera</h2>
+    <div>
+      <p>Los ríos han sido caminos, fuentes de agua y escenarios de la vida humana desde siempre. Muchas ciudades nacieron a su orilla, y casi todos tenemos un río en la memoria: el lugar donde jugamos de niños, donde paseamos, o simplemente el que cruzamos cada día sin detenernos a mirarlo.</p>
+      <p>Riovera nació para detenerse un momento. Cada artículo cuenta una parte del viaje de un río con palabras sencillas: de dónde viene el agua, qué le pasa por el camino y qué vida depende de ella.</p>
+      <p>No vendemos excursiones, deportes de aventura ni productos, y no ofrecemos asesoramiento profesional. Compartimos información general para mirar los ríos con más curiosidad y cuidarlos mejor.</p>
+      <div class="short" lang="en"><b>In short:</b> Riovera tells the story of a river in plain language. We sell no tours or products; we simply share general knowledge.</div>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 1: pega aquí tu código / paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="viaje" class="tint" style="padding-top:60px">
+  <div class="wrap">
+    <div class="sec-head"><h2>Del manantial al mar: cuatro paradas</h2><p>Sigamos el agua desde su nacimiento hasta el final. <span class="en" lang="en">From spring to sea, in four stops.</span></p></div>
+    <div class="journey">
+      <div class="st">
+        <span class="dot">1</span>
+        <div class="row"><div><small>Nacimiento <span lang="en">/ Source</span></small><h3>El manantial</h3><p>Muchos ríos nacen en las montañas, donde el agua de la lluvia o del deshielo brota del suelo en pequeños arroyos. Aquí el agua baja con fuerza y suele ser fría y muy clara.</p><p class="en" lang="en">Many rivers begin in the mountains, where rain and melting snow seep out of the ground.</p></div>
+        <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=600&q=80" alt="Cascada entre rocas y vegetación" loading="lazy"></div>
+      </div>
+      <div class="st">
+        <span class="dot">2</span>
+        <div class="row"><div><small>Curso alto <span lang="en">/ Upper course</span></small><h3>Cascadas y rápidos</h3><p>En las zonas de pendiente el río corre rápido, esculpe valles estrechos y arrastra piedras. Es un tramo de aguas bravas, rico en oxígeno, donde viven especies adaptadas a la corriente.</p><p class="en" lang="en">Steep slopes make the water fast, cold and rich in oxygen.</p></div>
+        <img src="https://images.unsplash.com/photo-1475113548554-5a36f1f523d6?auto=format&fit=crop&w=600&q=80" alt="Río de montaña entre piedras" loading="lazy"></div>
+      </div>
+      <div class="st">
+        <span class="dot">3</span>
+        <div class="row"><div><small>Curso medio <span lang="en">/ Middle course</span></small><h3>Meandros y llanuras</h3><p>El río se ensancha y la pendiente baja. Empieza a formar curvas llamadas meandros, recibe a otros ríos más pequeños, los afluentes, y deposita en sus orillas tierra fértil que alimenta bosques y cultivos.</p><p class="en" lang="en">The river widens, bends into meanders and gathers tributaries.</p></div>
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=80" alt="Río que serpentea por un valle" loading="lazy"></div>
+      </div>
+      <div class="st">
+        <span class="dot">4</span>
+        <div class="row"><div><small>Desembocadura <span lang="en">/ Mouth</span></small><h3>El encuentro con el mar</h3><p>Al final del viaje, el río entrega su agua al mar. Allí, el agua dulce se mezcla con la salada y forma estuarios o deltas, ambientes muy ricos donde se crían muchas especies.</p><p class="en" lang="en">Fresh and salt water mix in estuaries and deltas, among the richest habitats on Earth.</p></div>
+        <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=600&q=80" alt="Costa donde el agua llega al mar" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div class="pic"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Valle verde con un río al atardecer" loading="lazy"></div>
+    <div>
+      <h2>El agua que nunca se detiene</h2>
+      <p>Los ríos forman parte del ciclo del agua. El sol calienta los océanos, el agua se evapora, se convierte en nubes y vuelve a la tierra en forma de lluvia o nieve. Parte de esa agua se filtra en el suelo y otra parte corre por la superficie hasta formar arroyos y ríos.</p>
+      <p>Así, el agua que hoy pasa por un río ha viajado mucho antes de llegar hasta allí, y seguirá viajando después. Entender este ciclo nos ayuda a ver por qué lo que ocurre río arriba afecta a todo lo que está río abajo.</p>
+      <p class="en" lang="en">Rivers are part of the water cycle: what happens upstream affects everything downstream.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Las partes de un río</h2><p>Un pequeño vocabulario fluvial. <span class="en" lang="en">A small river glossary.</span></p></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Término</th><th>Qué significa</th><th>Ejemplo</th></tr></thead>
+        <tbody>
+          <tr><td>Afluente<i lang="en">Tributary</i></td><td>Río más pequeño que desemboca en otro mayor</td><td>Un arroyo que se une al río principal</td></tr>
+          <tr><td>Cuenca<i lang="en">Basin</i></td><td>Territorio cuya agua drena hacia un mismo río</td><td>Valles y montañas que alimentan un río</td></tr>
+          <tr><td>Meandro<i lang="en">Meander</i></td><td>Curva amplia que forma el río en terreno llano</td><td>Las vueltas de un río en una llanura</td></tr>
+          <tr><td>Delta<i lang="en">Delta</i></td><td>Terreno formado por sedimentos donde el río llega al mar</td><td>Islas y canales en la desembocadura</td></tr>
+          <tr><td>Estuario<i lang="en">Estuary</i></td><td>Tramo final donde se mezclan agua dulce y salada</td><td>Una amplia boca de río junto al mar</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="vida">
+  <div class="wrap">
+    <div class="sec-head"><h2>La vida que depende del río</h2><p>Las orillas son uno de los ambientes más ricos de la naturaleza. <span class="en" lang="en">Riverbanks are among the richest habitats in nature.</span></p></div>
+    <div class="life">
+      <div class="lf"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="Bosque de ribera junto al agua" loading="lazy"><div><h3>El bosque de ribera</h3><p>Los árboles de la orilla dan sombra, frenan la erosión y sirven de refugio a aves e insectos.</p></div></div>
+      <div class="lf"><img src="https://images.unsplash.com/photo-1500964757637-c85e8a162699?auto=format&fit=crop&w=700&q=80" alt="Pradera verde cerca de un río" loading="lazy"><div><h3>Prados y humedales</h3><p>Cuando el río crece, estos espacios absorben el agua como una esponja y alimentan a muchas especies.</p></div></div>
+      <div class="lf"><img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=80" alt="Aguas tranquilas rodeadas de naturaleza" loading="lazy"><div><h3>Las aguas tranquilas</h3><p>En los remansos viven peces, anfibios y plantas acuáticas que dependen del agua limpia.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="seguro" class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Paseos por el río con seguridad</h2><p>Un río puede parecer tranquilo y cambiar con rapidez. <span class="en" lang="en">A river can look calm and change fast.</span></p></div>
+    <div class="safe">
+      <div><h3>Infórmate antes de ir</h3><p>Consulta el estado del río, el caudal y el tiempo previsto, sobre todo si ha llovido en las montañas. <span class="en" lang="en">Check flow and weather first.</span></p></div>
+      <div><h3>Respeta las señales</h3><p>Sigue los avisos locales y las zonas permitidas para el baño o la navegación. <span class="en" lang="en">Follow local signs.</span></p></div>
+      <div><h3>Cuidado con las piedras</h3><p>Las rocas mojadas resbalan. Usa calzado con buen agarre y camina despacio. <span class="en" lang="en">Wet rocks are slippery.</span></p></div>
+      <div><h3>No subestimes la corriente</h3><p>Incluso aguas poco profundas pueden arrastrarte. Evita cruzar si no estás seguro. <span class="en" lang="en">Never underestimate a current.</span></p></div>
+      <div><h3>Ve acompañado</h3><p>Avisa a alguien de tu ruta y evita ir solo, sobre todo con niños o en zonas apartadas. <span class="en" lang="en">Tell someone your plans.</span></p></div>
+      <div><h3>No dejes rastro</h3><p>Llévate tu basura y respeta a las plantas y los animales de la ribera. <span class="en" lang="en">Leave no trace.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Miradas al agua</h2></div>
+    <div class="gal">
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=700&q=80" alt="Río entre montañas con luz suave" loading="lazy"></div><figcaption>Un río entre montañas al amanecer.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?auto=format&fit=crop&w=900&q=80" alt="Río amplio rodeado de naturaleza" loading="lazy"></div><figcaption>El agua da vida a todo lo que toca.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=700&q=80" alt="Agua tranquila con reflejos" loading="lazy"></div><figcaption>La calma de un remanso.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 2: pega aquí tu código / paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="faq" class="tint">
+  <div class="wrap narrow">
+    <div class="sec-head"><h2>Preguntas frecuentes</h2></div>
+    <details><summary>¿Riovera organiza excursiones o vende actividades?</summary><p>No. Riovera es un sitio informativo. No vendemos excursiones, deportes, equipamiento ni ningún otro producto o servicio. <span class="en" lang="en">Riovera is informational only and sells nothing.</span></p></details>
+    <details><summary>¿Cuál es la diferencia entre un río y un arroyo?</summary><p>Un arroyo suele ser una corriente más pequeña y estrecha. Normalmente varios arroyos se unen y forman un río, aunque la frontera entre ambos no siempre es exacta. <span class="en" lang="en">A stream is smaller; streams often join to form a river.</span></p></details>
+    <details><summary>¿Por qué los ríos son importantes?</summary><p>Proporcionan agua, alimentan ecosistemas, fertilizan la tierra y han sido rutas de transporte y comunicación durante siglos. <span class="en" lang="en">They supply water, habitats and fertile land.</span></p></details>
+    <details><summary>¿Cómo podemos ayudar a cuidar los ríos?</summary><p>No tirando residuos, usando el agua con responsabilidad, respetando las orillas y apoyando las iniciativas locales de limpieza y conservación. <span class="en" lang="en">Do not litter, use water wisely and respect the banks.</span></p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <div class="disclaimer" role="note">
+      <h3>Aviso legal / Disclaimer</h3>
+      <p>El contenido de Riovera tiene fines exclusivamente informativos y educativos. No constituye asesoramiento profesional, médico, de seguridad ni de actividades al aire libre. Las condiciones de los ríos cambian con rapidez según el clima y el lugar, por lo que debes seguir siempre las indicaciones de las autoridades locales, evaluar tus propios límites y, en caso de emergencia, llamar a los servicios de emergencia de tu zona. Las imágenes son solo ilustrativas y no representan ni promocionan ningún producto, marca o servicio. Riovera no vende productos ni servicios y no ofrece garantías sobre los resultados de aplicar lo aquí explicado. Puede mostrarse publicidad de terceros, de cuyo contenido no somos responsables.</p>
+      <p lang="en">The content on Riovera is provided for general informational and educational purposes only and is not professional, medical, safety or outdoor-activity advice. River conditions change quickly, so always follow local authorities, know your limits and contact local emergency services in an emergency. Images are used for illustration only and do not represent or endorse any product, brand or service. Riovera does not sell products or services and makes no guarantees about results. Third-party advertising may appear on this site, and we are not responsible for its content.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Riovera, inicio">
+          <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M26 7c-9 4-1 9-7 14s-2 9 2 12" fill="none" stroke="#2F6B50" stroke-width="5" stroke-linecap="round"/><circle cx="12" cy="11" r="2.4" fill="#E9C46A"/></svg>
+          <span>Riovera</span>
+        </a>
+        <p>Un espacio de lectura independiente sobre los ríos, su viaje y su vida. <span lang="en">An independent reading space about rivers.</span></p>
+      </div>
+      <ul>
+        <li><a href="privacy.html">Política de privacidad / Privacy Policy</a></li>
+        <li><a href="terms.html">Términos y condiciones / Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="copy">&copy; 2026 Riovera. Todos los derechos reservados. <span lang="en">All rights reserved.</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
